@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+
+        }
+        body{
+            min-height: 100vh;
+            line-height: 1.6;
+
+        }
+        .hero{
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+            background-image: url(swimming\ rode.jpg);
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+
+        }
+        p{
+            font-weight: 700;
+            font-size: 50px;
+            background-color: rgba(255,255,255,0.6);
+            color:orange;
+            padding: 10px;
+
+        }
+        .hero2{
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+        }
+    </style>
+</head>
+<body>
+   <section class="hero">
+    <div class="herocontent">
+        <p data-aos="slide-left" data-aos-delay="100">Welcome to my page</p>
+    </div>
+   </section>
+   <section class="hero2" data-aos="fade-up">
+    <p data-aos="silde-right" data-aos-delay="300">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Incidunt temporibus alias exercitationem, beatae, possimus totam reiciendis enim provident deserunt commodi voluptas ipsa odio soluta nostrum, maxime veritatis iste non expedita.</p>
+   </section> 
+
+
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+   <script>
+    
+  AOS.init()
+  {
+    offset:100;
+    disable:false;
+    duration:800;
+    startEvent:'load';
+
+  };
+
+
+   </script>
+</body>
+</html>

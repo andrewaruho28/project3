@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <style>
+        button{
+            color: aqua;
+            font-weight: bold;
+            background-color: blue;
+            border: none;
+            padding: 10px;
+            border-radius: 30px;
+
+        }
+        button:hover{
+            background: orange;
+            color: white;
+            cursor: pointer;
+        }
+        .container{
+            display: grid;
+            gap: 20px;
+            grid-template-columns: repeat(auto-fill,minmax(600px,1fr));
+
+           
+            
+        }
+        .box1{
+            width: 300px;
+            height: 300px;
+            background-color: aquamarine;
+            
+        }
+        img{
+            width: 300px;
+            height: 300px;
+            object-fit: cover;
+
+        }
+        @media(max-width:480px){
+         img{
+            width: 100px;
+            height: 100px;
+            object-fit: contain;
+        
+
+        } 
+        .container{
+            grid-template-columns: repeat(1,1fr);
+            flex-direction: column-reverse;
+            gap: 10px;
+        }  
+        }
+
+
+        table{
+            border: 1px solid gainsboro;
+            padding: 30px;
+            align-items: center;
+              border-collapse: collapse;  
+        }
+        tr,th,td{
+            border: 1px solid black;
+            border-collapse: collapse;
+            
+        }
+        .head{
+            border: none;
+            text-align: center;
+            margin: 30px ;
+            padding-left: 30px;
+        }
+        td{
+           padding: 5px;
+           border: 1px solid red;
+        }
+        .main{
+            border: 10px solid gainsboro;
+            width: 600px;
+            padding: 50px 30px;
+
+        }
+        th{
+            background-color: aqua;
+        }
+        tr:nth-child(odd){
+            color: bisque;
+        }
+         tr:nth-child(even){
+            color: blue;
+         }
+    </style>
+   <!-- Font Awesome 6 Free CDN -->
+     <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <button>
+        SUBSCRIBE
+        <i class="fa fa-bell" aria-hidden="true"></i>
+    </button>
+    <div class="container">
+<div class="box1"><img src="swimming rode.jpg" alt=""></div>
+    <div class="box1"><img src="teddy bear.jpg" alt=""></div>
+    <div class="box1"><img src="tote bag 1.webp" alt=""></div>
+    <div class="box1"><img src="tote bag 1.webp" alt=""></div>
+    <div class="box1"><img src="tote bag 1.webp" alt=""></div>
+    <div class="box1"><img src="tote bag 1.webp" alt=""></div>
+    <div class="box1"><img src="tote bag 1.webp" alt=""></div>
+    <div class="box1"><img src="tote bag 1.webp" alt=""></div>
+    </div>
+    <div class="main">
+       <h2>Simple Table in Html</h2>
+
+    <table>
+       
+        <tr>
+            <th>Name</th>
+            <th>Skill set</th>
+        </tr>
+        <tr>
+            <td>Shreya</td>
+            <td>HTML,CSS</td>
+        </tr>
+        <tr>
+            <td>Shreya</td>
+            <td>HTML,CSS</td>
+        </tr>
+        
+        <tr>
+            <td>Shreya</td>
+            <td>HTML,CSS</td>
+        </tr>
+        <tr>
+            <td>Shreya</td>
+            <td>HTML,CSS</td>
+        </tr>
+    </table>
+    
+    </div>
+
+ 
+     
+</body>
+</html>
